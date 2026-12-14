@@ -34,9 +34,10 @@ Danach erscheint der Stapel „Datenschutz Grundlagen (inoff.)“ mit 5 Untersta
 
 **Wie geprüft wurde**
 
-- **Zwei fachliche Durchgänge über alle 74 Karten** (Dezember 2026). Dabei wurden Karten präzisiert, z. B. zu Fristen, Beispielen und Paragrafen. Den Stand beschreibt [`pruefung/PRUEFSTAND.md`](pruefung/PRUEFSTAND.md).
+- **Drei fachliche Durchgänge über alle 74 Karten** (Dezember 2026). Dabei wurden Karten präzisiert, z. B. zu Fristen, Beispielen und Paragrafen. Den Stand beschreibt [`pruefung/PRUEFSTAND.md`](pruefung/PRUEFSTAND.md).
 - **Aktueller Rechtsstand:** Zahlen und Gesetzesnamen, die sich in den letzten Jahren geändert haben, wurden mit Quellen abgeglichen: TDDDG statt TTDSG, DDG statt TMG, EU-US Data Privacy Framework, Bußgeld nach § 20 UWG, Aufbewahrung von Buchungsbelegen, EuGH-Urteil zu § 26 BDSG.
-- **Eigene Formulierungen:** Alle Karten sind neu geschrieben. Ein automatischer Abgleich mit Lehrmaterial fand keine wörtliche Übereinstimmung ab 6 Wörtern (ein Teil nur von Hand abgeglichen).
+- **Gegenprobe mit dem Gesetz:** Alle 23 zitierten DSGVO-Artikel sowie § 7 UWG und § 25 TDDDG wurden mit dem öffentlichen Gesetzestext abgeglichen. Dabei wurden 4 Karten genauer gefasst.
+- **Eigene Formulierungen:** Alle Karten sind neu geschrieben. Ein automatischer Abgleich mit dem vollständigen Text des Lehrmaterials fand keine wörtliche Übereinstimmung ab 5 Wörtern, abgesehen von Normzitaten wie „Art. 6 Abs. 1 DSGVO“.
 - **Technik:** Die Datei wird automatisch aus einer lesbaren Kartenliste gebaut und dabei geprüft. Sie enthält nur Text, keine Programme, Bilder oder Links. Ob die Prüfung funktioniert, wird jedes Mal mit 29 absichtlich manipulierten Testdateien kontrolliert. Einzelheiten: [TECHNIK.md](TECHNIK.md).
 
 **Grenzen**

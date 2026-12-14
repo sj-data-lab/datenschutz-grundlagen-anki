@@ -17,9 +17,11 @@ Stand: Dezember 2026, 74 Karten.
 | Beschäftigtendatenschutz: § 26 BDSG nach EuGH C-34/21 nur eingeschränkt anwendbar | Urteil des EuGH vom 30.03.2023 |
 | Buchungsbelege 8 Jahre, Bücher und Abschlüsse 10 Jahre | § 147 AO, § 257 HGB in der Fassung seit 2025 |
 
+4. **Gegenprobe mit dem Gesetzestext** (öffentliche Quellen: dsgvo-gesetz.de, gesetze-im-internet.de): Jede Artikelangabe auf den Karten passt zum Thema des Artikels (23 DSGVO-Artikel). Wortlaut abgeglichen für Art. 12, 15, 21, 33, 35 DSGVO, § 7 UWG und § 25 TDDDG. Dabei genauer gefasst: Auskunft (alle Rechte aus Art. 15 Abs. 1 e), Widerspruch gegen Direktwerbung (Art. 21 Abs. 2 und 3), Rat des Datenschutzbeauftragten bei der DSFA (nur falls benannt), Hinweis auf Widerspruch nach § 7 Abs. 3 UWG (Übermittlungskosten).
+
 ## Eigene Worte
 
-Alle Karten sind neu formuliert. Ein automatischer Abgleich mit Lehrmaterial ergab keine Folge von 6 oder mehr Wörtern, die wörtlich übereinstimmt. Für einen Teil des Materials war nur ein Abgleich von Hand möglich. Gesetzesbegriffe und Artikelüberschriften stehen bewusst so wie im Gesetz.
+Alle Karten sind neu formuliert. Ein automatischer Abgleich mit dem vollständigen Text des Lehrmaterials ergab keine Folge von 5 oder mehr Wörtern, die wörtlich übereinstimmt, abgesehen von Normzitaten und Daten (z. B. „Art. 6 Abs. 1 DSGVO“). Fünf Stellen, die bei 5 Wörtern anschlugen, wurden vorher umformuliert. Gesetzesbegriffe und Artikelüberschriften stehen bewusst so wie im Gesetz.
 
 ## Was nicht geprüft wurde
 
