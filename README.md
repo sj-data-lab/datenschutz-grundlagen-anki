@@ -1,5 +1,8 @@
 # Datenschutz Grundlagen – Anki-Karten (inoffiziell)
 
+> **Stand: 14. Dezember 2026 · Version 1.0 · wird weiter bearbeitet**
+> Der Stapel deckt alle Themen der Grundlagen ab (DSGVO, BDSG, TOM, Betroffenenrechte, Auftragsverarbeitung, Datenpannen). Kommen weitere Unterlagen oder Übungsaufgaben dazu, werden Karten ergänzt und nachgeschärft. Neue Versionen einfach erneut importieren, dein Lernstand bleibt erhalten. Was sich geändert hat, steht unter [Versionen](../../releases).
+
 74 Lernkarten zu den Grundlagen von Datenschutz und Datensicherheit nach DSGVO und BDSG, sortiert in 5 Themen. Gedacht für Umschulung und Ausbildung in den IT-Berufen. Kostenlos, zum Lernen mit der App [Anki](https://apps.ankiweb.net).
 
 **Direkt zum Download:** [sj-data-lab.github.io/datenschutz-grundlagen-anki](https://sj-data-lab.github.io/datenschutz-grundlagen-anki/)
