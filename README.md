@@ -17,7 +17,7 @@
 
 Danach erscheint der Stapel „Datenschutz Grundlagen (inoff.)“ mit 5 Unterstapeln.
 
-**Neue Version?** Einfach genauso herunterladen und importieren. Geänderte Karten werden aktualisiert, dein Lernstand bleibt erhalten. Der Stapel ist technisch genauso gebaut wie der [AP1-Stapel](https://github.com/sj-data-lab/ap1-fi-anki), bei dem das am PC getestet ist.
+**Neue Version?** Einfach genauso herunterladen und importieren. Geänderte Karten werden aktualisiert, dein Lernstand bleibt erhalten.
 
 ## Die 5 Themen
 
@@ -48,7 +48,6 @@ Danach erscheint der Stapel „Datenschutz Grundlagen (inoff.)“ mit 5 Untersta
 - **Geprüft hat eine KI.** Anders als beim AP1-Stapel ist nicht jede Karte einzeln mit einer Quelle belegt, sondern vor allem die Karten mit Zahlen, Fristen und Paragrafen.
 - **Bisher hat keine Lehrkraft und keine Juristin oder kein Jurist die Karten durchgesehen.** Die Prüfungen ersetzen keine Prüfung durch Fachleute.
 - **Recht ändert sich.** Stand ist Dezember 2026.
-- **Handy:** Der Import auf Android und iPhone ist nicht getestet.
 
 ## Fehler gefunden?
 

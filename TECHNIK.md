@@ -18,7 +18,7 @@ Bau, Prüfung und Gegenprobe laufen bei jedem Push und Pull Request. Ein Release
 **Wann es einen Herkunftsnachweis gibt.** GitHub bietet Attestierungen im kostenlosen Plan nur für öffentliche Repositories an. In einem privaten Repository schlägt der Schritt fehl, und dann entsteht bewusst kein Release. Ob eine Version attestiert ist, erkennst du daran, dass die Release-Notiz auf die Attestierung verweist und `gh attestation verify` (siehe unten) für genau deine Datei Erfolg meldet.
 
 ## Update ohne Verlust des Lernstands
-Anki aktualisiert eine Karte beim normalen Import, wenn drei Dinge zutreffen: Die Karte hat dieselbe Kennung (GUID), der Notiztyp ist unverändert, und die Karte in der Datei ist neuer als deine. So ist dieser Stapel gebaut. Fälligkeit, Intervall und Wiederholungen bleiben erhalten. Der Stapel nutzt denselben Notiztyp und denselben Bau wie der [AP1-Stapel](https://github.com/sj-data-lab/ap1-fi-anki); dort ist das Update am PC mit der Import-Funktion von Anki gemessen (siehe dessen `pruefung/ABNAHME.md`). Für diesen Stapel selbst gibt es noch keinen eigenen Import-Test. AnkiDroid und AnkiMobile sind nicht getestet.
+Anki aktualisiert eine Karte beim normalen Import, wenn drei Dinge zutreffen: Die Karte hat dieselbe Kennung (GUID), der Notiztyp ist unverändert, und die Karte in der Datei ist neuer als deine. So ist dieser Stapel gebaut. Fälligkeit, Intervall und Wiederholungen bleiben erhalten. Der Stapel nutzt denselben Notiztyp und denselben Bau wie der [AP1-Stapel](https://github.com/sj-data-lab/ap1-fi-anki); dort ist das Update am PC mit der Import-Funktion von Anki gemessen (siehe dessen `pruefung/ABNAHME.md`).
 
 Der Notiztyp heißt aus diesem Grund „AP1 Basis“. Wer beide Stapel nutzt, hat so nur einen Notiztyp in Anki.
 
