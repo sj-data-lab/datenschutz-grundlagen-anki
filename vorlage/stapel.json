@@ -1,0 +1,27 @@
+{
+  "hauptstapel": "Datenschutz Grundlagen (inoff.)",
+  "paketname": "Datenschutz_Grundlagen_inoff",
+  "zeitstempel": 1797269274,
+  "unterstapel": [
+    {
+      "id": 2071600101,
+      "name": "1 Grundbegriffe & Grundsätze"
+    },
+    {
+      "id": 2071600102,
+      "name": "2 Verantwortliche & Betroffenenrechte"
+    },
+    {
+      "id": 2071600103,
+      "name": "3 TOM, Folgenabschätzung & Datensicherheit"
+    },
+    {
+      "id": 2071600104,
+      "name": "4 Beschäftigte, Kunden & Auftragsverarbeitung"
+    },
+    {
+      "id": 2071600105,
+      "name": "5 Datenpannen & Datenschutzmanagement"
+    }
+  ]
+}
